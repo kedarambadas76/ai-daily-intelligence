@@ -1,0 +1,8 @@
+requests
+python-dotenv
+ollama
+chromadb
+sentence-transformers
+apscheduler
+pandas
+streamlit
