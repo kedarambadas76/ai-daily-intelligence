@@ -13,6 +13,9 @@ class Project:
     language: str | None = None
     topics: list[str] = field(default_factory=list)
     created_at: str | None = None
+    discussion_url: str | None = None   # e.g. the HN comments page
+    forks: int = 0
+    filter_reason: str | None = None    # set by the quality filter
     discovered_at: str = field(
         default_factory=lambda: datetime.now(timezone.utc).isoformat(timespec="seconds")
     )
